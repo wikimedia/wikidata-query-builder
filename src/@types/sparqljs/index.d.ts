@@ -7,7 +7,7 @@ declare module 'sparqljs' {
 	// Definitions: https://github.com/DefinitelyTyped/DefinitelyTyped
 	// TypeScript Version: 2.1
 	// Copied from https://github.com/DefinitelyTyped/DefinitelyTyped/blob/master/types/sparqljs/index.d.ts
-	import * as RdfJs from 'rdf-js';
+	import * as RdfJs from '@rdfjs/types';
 
 	export interface Wildcard {
 		readonly termType: 'Wildcard';

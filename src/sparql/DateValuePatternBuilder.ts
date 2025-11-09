@@ -6,7 +6,7 @@ import rdfNamespaces from '@/sparql/rdfNamespaces';
 import SyntaxBuilder from '@/sparql/SyntaxBuilder';
 import TripleBuilder from '@/sparql/TripleBuilder';
 import ValuePatternBuilder from '@/sparql/ValuePatternBuilder';
-import * as RdfJs from 'rdf-js';
+import * as RdfJs from '@rdfjs/types';
 import { BindPattern, FilterPattern, Pattern, VariableTerm } from 'sparqljs';
 
 enum Precision {
